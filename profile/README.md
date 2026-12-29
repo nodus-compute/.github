@@ -1,8 +1,8 @@
 <div align="center">
   <a href="https://nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=header">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/logo-animated-dark.svg">
-      <img src="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/logo-animated.svg" alt="nodus-compute" width="560">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/logo-animated-dark.png">
+      <img src="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/logo-animated.png" alt="nodus-compute" width="560">
     </picture>
   </a>
   <br>
