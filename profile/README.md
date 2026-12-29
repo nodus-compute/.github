@@ -1,27 +1,23 @@
 <div align="center">
-  <!-- TODO(pranav): replace with nodus-compute website URL -->
-  <a href="https://TODO-nodus-compute-domain?utm_source=github&utm_medium=org-profile&utm_campaign=header">
-    <!-- TODO(pranav): replace with nodus-compute logo URL -->
+  <a href="https://nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=header">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="TODO-nodus-compute-logo-dark.svg">
-      <img src="TODO-nodus-compute-logo.svg" alt="nodus-compute" width="560">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/logo-animated-dark.svg">
+      <img src="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/logo-animated.svg" alt="nodus-compute" width="560">
     </picture>
   </a>
   <br>
-  <!-- TODO(pranav): replace with nodus-compute tagline URL -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="TODO-nodus-compute-tagline-dark.svg">
-    <img src="TODO-nodus-compute-tagline.svg" width="600" height="48" alt="nodus-compute">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/tagline-dark.svg">
+    <img src="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/tagline.svg" width="600" height="48" alt="Sub-GPU compute. Zero Kubernetes.">
   </picture>
 </div>
 
 ---
 
-<!-- TODO(pranav): replace with a one-paragraph nodus-compute product blurb -->
-TODO — one-paragraph description of nodus-compute.
+Nodus Compute is a standalone, zero-Kubernetes GPU compute stack: a single-binary host daemon pairs directly with an edge clearinghouse to turn any GPU — enterprise BYOC or third-party idle supply — into programmable sub-GPU slices.
 
-- **[TODO product name](https://github.com/nodus-compute/TODO)**: TODO — one-line description.
-- **[TODO product name](https://github.com/nodus-compute/TODO)**: TODO — one-line description.
-- **[TODO product name](https://github.com/nodus-compute/TODO)**: TODO — one-line description.
+- **[open-vgpu](https://github.com/nodus-compute/open-vgpu)**: pure-C sub-GPU virtualization — all 24 CUDA allocation APIs virtualized with ~0.08% launch overhead, no CUDA headers required.
+- **[BulletServe](https://github.com/nodus-compute/BulletServe)**: spatial-temporal SM disaggregation that runs prefill and decode on the same GPU.
+- **[Nodus-sdk-python](https://github.com/nodus-compute/Nodus-sdk-python)**: the Python SDK for the Nodus Compute API and exchange.
 
-[Docs](https://TODO-nodus-compute-domain/docs?utm_source=github&utm_medium=org-profile&utm_campaign=docs) <!-- TODO(pranav): replace with nodus-compute docs URL --> · [Website](https://TODO-nodus-compute-domain?utm_source=github&utm_medium=org-profile&utm_campaign=website) <!-- TODO(pranav): replace with nodus-compute website URL --> · [X](https://x.com/TODO-nodus-compute-handle) <!-- TODO(pranav): replace with nodus-compute X URL --> · [Discord](https://discord.gg/TODO-nodus-compute-invite) <!-- TODO(pranav): replace with nodus-compute Discord URL --> · [LinkedIn](https://www.linkedin.com/company/TODO-nodus-compute) <!-- TODO(pranav): replace with nodus-compute LinkedIn URL -->
+[Website](https://nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=website) · [Console](https://console.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=console) · [Market](https://market.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=market) · [Research](https://research.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=research)
