@@ -14,10 +14,10 @@
 
 ---
 
-Nodus Compute is a chip-agnostic virtualization layer for accelerator fleets: one execution model across GPUs, TPUs, FPGAs, and custom chips, with a dedicated backend for each supported architecture. As traffic changes, its agent swarm gives busy jobs more compute and routes work to underused chips within your latency and reliability targets — sharing idle capacity for revenue is optional.
+Nodus Compute is virtualization software for accelerator fleets. Run more work on the same fleet: as traffic changes, the agent swarm gives busy jobs more compute and routes work to underused chips within your latency and reliability targets.
 
-- **[open-vgpu](https://github.com/nodus-compute/open-vgpu)**: the open primitive for partitioning chips and multiplexing workloads — all 24 CUDA allocation APIs virtualized with ~0.08% launch overhead, no CUDA headers.
-- **[BulletServe](https://github.com/nodus-compute/BulletServe)**: serve models through an API — spatial-temporal SM disaggregation runs prefill and decode on the same GPU.
-- **[Nodus-sdk-python](https://github.com/nodus-compute/Nodus-sdk-python)**: the Python SDK for the compute exchange — send requests, stream responses, and license capacity.
+- **[open-vgpu](https://github.com/nodus-compute/open-vgpu)**: the open virtualization primitive. It partitions chips and multiplexes workloads, virtualizing all 24 CUDA allocation APIs with ~0.08% launch overhead and no CUDA headers.
+- **[BulletServe](https://github.com/nodus-compute/BulletServe)**: serving through an API. It runs prefill and decode on the same GPU with spatial-temporal SM disaggregation.
+- **[Nodus-sdk-python](https://github.com/nodus-compute/Nodus-sdk-python)**: the Python SDK. Send requests, stream responses, and license idle capacity on the compute exchange.
 
 [Website](https://nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=website) · [Console](https://console.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=console) · [Market](https://market.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=market) · [Research](https://research.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=research)
