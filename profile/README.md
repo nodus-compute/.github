@@ -17,7 +17,8 @@
 Nodus Compute is virtualization software for accelerator fleets. Run more work on the same fleet: as traffic changes, the agent swarm gives busy jobs more compute and routes work to underused chips within your latency and reliability targets.
 
 - **[open-vgpu](https://github.com/nodus-compute/open-vgpu)**: the open virtualization primitive. It partitions chips and multiplexes workloads, virtualizing all 24 CUDA allocation APIs with ~0.08% launch overhead and no CUDA headers.
-- **[BulletServe](https://github.com/nodus-compute/BulletServe)**: serving through an API. It runs prefill and decode on the same GPU with spatial-temporal SM disaggregation.
-- **[Nodus-sdk-python](https://github.com/nodus-compute/Nodus-sdk-python)**: the Python SDK. Send requests, stream responses, and license idle capacity on the compute exchange.
+- **[nodus-helix](https://github.com/nodus-compute/nodus-helix)**: the kernel DSL with compile-time proven contracts. Python syntax and accelerator-target performance, with every contract discharged by the solver at build time.
+- **[NodusFS](https://github.com/nodus-compute/NodusFS)**: the filesystem designed for agent swarms. Shared immutable layers, copy-on-write session views, RAM-first tiering, and a receipt for every operation.
+- **[nodus-loom](https://github.com/pvarshh/nodus-loom)**: the tape-trust transport suite. It is the reference implementation of t3s, built for the post-quantum internet with one-time pad tape and no key-derivation function on the data path.
 
 [Website](https://nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=website) · [Console](https://console.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=console) · [Market](https://market.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=market) · [Research](https://research.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=research)
