@@ -8,16 +8,16 @@
   <br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/tagline-dark.svg">
-    <img src="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/tagline.svg" width="600" height="48" alt="Sub-GPU compute. Zero Kubernetes.">
+    <img src="https://raw.githubusercontent.com/nodus-compute/media/main/nodus-compute/tagline.svg" width="600" height="48" alt="Virtualization software for accelerator fleets">
   </picture>
 </div>
 
 ---
 
-Nodus Compute is a standalone, zero-Kubernetes GPU compute stack: a single-binary host daemon pairs directly with an edge clearinghouse to turn any GPU — enterprise BYOC or third-party idle supply — into programmable sub-GPU slices.
+Nodus Compute is a chip-agnostic virtualization layer for accelerator fleets: one execution model across GPUs, TPUs, FPGAs, and custom chips, with a dedicated backend for each supported architecture. As traffic changes, its agent swarm gives busy jobs more compute and routes work to underused chips within your latency and reliability targets — sharing idle capacity for revenue is optional.
 
-- **[open-vgpu](https://github.com/nodus-compute/open-vgpu)**: pure-C sub-GPU virtualization — all 24 CUDA allocation APIs virtualized with ~0.08% launch overhead, no CUDA headers required.
-- **[BulletServe](https://github.com/nodus-compute/BulletServe)**: spatial-temporal SM disaggregation that runs prefill and decode on the same GPU.
-- **[Nodus-sdk-python](https://github.com/nodus-compute/Nodus-sdk-python)**: the Python SDK for the Nodus Compute API and exchange.
+- **[open-vgpu](https://github.com/nodus-compute/open-vgpu)**: the open primitive for partitioning chips and multiplexing workloads — all 24 CUDA allocation APIs virtualized with ~0.08% launch overhead, no CUDA headers.
+- **[BulletServe](https://github.com/nodus-compute/BulletServe)**: serve models through an API — spatial-temporal SM disaggregation runs prefill and decode on the same GPU.
+- **[Nodus-sdk-python](https://github.com/nodus-compute/Nodus-sdk-python)**: the Python SDK for the compute exchange — send requests, stream responses, and license capacity.
 
 [Website](https://nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=website) · [Console](https://console.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=console) · [Market](https://market.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=market) · [Research](https://research.nodus-compute.ai?utm_source=github&utm_medium=org-profile&utm_campaign=research)
